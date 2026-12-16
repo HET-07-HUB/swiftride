@@ -29,19 +29,16 @@ function Footer() {
                 <div className="block-list">
                   <ul>
                     <li>
-                      <Link>Home</Link>
+                      <Link to="/">Home</Link>
                     </li>
                     <li>
-                      <Link>About Us</Link>
+                      <Link to="/about">About Us</Link>
                     </li>
                     <li>
-                      <Link>Services</Link>
+                      <Link to="">Services</Link>
                     </li>
                     <li>
-                      <Link>Safety</Link>
-                    </li>
-                    <li>
-                      <Link>Contact</Link>
+                      <Link to="/safety">Safety</Link>
                     </li>
                   </ul>
                 </div>
@@ -54,44 +51,16 @@ function Footer() {
                 <div className="block-list">
                   <ul>
                     <li>
-                      <Link>Ride</Link>
+                      <Link to="/ride">Ride</Link>
                     </li>
                     <li>
-                      <Link>Drive</Link>
+                      <Link to="drive">Drive</Link>
                     </li>
                     <li>
                       <Link>Delivery</Link>
                     </li>
                     <li>
-                      <Link>Business</Link>
-                    </li>
-                    <li>
                       <Link>Airport</Link>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-
-              <div className="block3 block">
-                <div className="block-head">
-                  <h3>Company</h3>
-                </div>
-                <div className="block-list">
-                  <ul>
-                    <li>
-                      <Link>Careers</Link>
-                    </li>
-                    <li>
-                      <Link>Press</Link>
-                    </li>
-                    <li>
-                      <Link>Blog</Link>
-                    </li>
-                    <li>
-                      <Link>Sustainability</Link>
-                    </li>
-                    <li>
-                      <Link>Partners</Link>
                     </li>
                   </ul>
                 </div>
@@ -114,9 +83,6 @@ function Footer() {
                     </li>
                     <li>
                       <Link>Help Center</Link>
-                    </li>
-                    <li>
-                      <Link>Cookie Settings</Link>
                     </li>
                   </ul>
                 </div>

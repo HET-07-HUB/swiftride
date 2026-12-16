@@ -263,7 +263,7 @@
 @media (min-width: 600px) and (max-width: 991px) {
   .safety1 {
     flex-direction: column;
-    align-items: stretch;
+    align-items: center;
     gap: 24px;
     padding: 36px 0;
   }
