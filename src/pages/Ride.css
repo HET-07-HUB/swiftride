@@ -1,0 +1,215 @@
+.ride-page {
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.rides {
+  background-color: white;
+  width: 500px;
+  max-width: 100%;
+  height: auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.form-ride {
+  background-color: transparent;
+  padding: 0%;
+  border: none;
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+  margin-right: 0;
+  padding-bottom: 30px;
+  padding-top: 10px;
+  max-width: 100%;
+}
+
+.ride-icon {
+  font-size: 20px;
+  position: absolute;
+  left: 10px;
+}
+
+.ride-input {
+  border: none;
+  padding: 5px;
+  background-color: transparent;
+  max-width: 100%;
+  flex: 1;
+  padding: 15px 10px 15px 40px;
+  border-radius: 10px;
+}
+
+.ride-form {
+  display: flex;
+  align-items: center;
+  background-color: rgb(240, 237, 237);
+  width: 100%;
+  height: fit-content;
+  position: relative;
+  border-radius: 10px;
+  gap: 5px;
+  justify-content: space-between;
+}
+
+.time-option {
+  background-color: rgb(229, 225, 225);
+  border-radius: 50px;
+  border: 2px solid rgb(200, 200, 200);
+  padding: 4px;
+}
+
+.now {
+  justify-content: center;
+  padding: 5px;
+  background-color: #0866e9;
+  border-radius: 50px;
+  color: white;
+}
+
+.schedule {
+  justify-content: center;
+}
+
+.time-icon {
+  font-size: 18px;
+}
+
+.pick {
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 10px;
+}
+
+.r-link {
+  background-color: #0866e9;
+  padding: 10px 10px;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.r-link a {
+  color: white;
+  font-weight: 500;
+}
+
+.ride-map {
+  flex: 1;
+}
+
+.ride-maps {
+  border: none;
+  flex: 1;
+  border-radius: 10px;
+  max-width: 100%;
+  width: 100%;
+  height: 100%;
+}
+
+.select {
+  padding: 30px 0px 20px 0px;
+}
+
+.select-txt h3 {
+  font-weight: 450;
+}
+
+.option-content {
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 20px 0px;
+  border: 1px solid #d5dce0;
+  padding: 10px 10px;
+  border-radius: 10px;
+}
+
+.option-img {
+  width: 50px;
+  height: 50px;
+}
+
+.option-head {
+  font-weight: 400px;
+}
+
+.option-txt {
+  flex-direction: column;
+  flex: 1;
+}
+
+.option-link a {
+  padding: 8px 10px;
+  border: 1px solid #d5dce0;
+  border-radius: 10px;
+  color: black;
+}
+
+@media (min-width: 992px) and (max-width: 1200px) {
+  .ride-page {
+    flex-direction: column;
+  }
+
+  .rides {
+    width: 100%;
+  }
+
+  .ride-maps {
+    height: 500px;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 992px) {
+  .ride-page {
+    flex-direction: column;
+  }
+
+  .rides {
+    width: 100%;
+  }
+
+  .ride-maps {
+    height: 500px;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .ride-page {
+    flex-direction: column;
+  }
+
+  .rides {
+    width: 100%;
+  }
+
+  .ride-maps {
+    height: 500px;
+  }
+
+  .ride-icon {
+    font-size: 12px;
+  }
+
+  .ride-input {
+    padding: 10px 10px 10px 30px;
+  }
+
+  .time-icon {
+    font-size: 12px;
+  }
+
+  .time-option {
+    align-items: center;
+    padding: 0;
+  }
+
+  .now {
+    align-items: center;
+    padding: 8px;
+  }
+
+  .schedule {
+    padding: 8px;
+  }
+}
