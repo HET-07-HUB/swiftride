@@ -398,7 +398,7 @@ function Home() {
 
               <div className="trust-link flex">
                 <Link to="safety">
-                  <span>Explore Safety </span>
+                  <span>Explore Safety</span>
                   <FaArrowRightLong className="arrow" />
                 </Link>
               </div>
