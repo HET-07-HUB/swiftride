@@ -115,7 +115,7 @@ function Home() {
                 <img
                   src={require("../assets/moving.avif")}
                   alt="SwiftRide hero visual"
-                  className="move-img"
+                  className="move-img1"
                 />
               </div>
 
@@ -158,7 +158,7 @@ function Home() {
           <div className="container">
             <div className="choose1">
               <h2>
-                Choose the Ride that{" "}
+                Choose the Ride that
                 <span style={{ color: "#0866E9" }}>fits</span>
               </h2>
             </div>

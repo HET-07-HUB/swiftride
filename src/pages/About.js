@@ -117,7 +117,7 @@ function About() {
                 className="about3-img"
               ></img>
               <div className=" img-txt flex flex-align gap-10">
-                <IoIosRadio />
+                <IoIosRadio className="img-icon"/>
                 <span>Live Trip Sharing • SOS Support</span>
               </div>
             </div>

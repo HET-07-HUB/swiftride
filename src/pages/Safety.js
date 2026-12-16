@@ -3,6 +3,7 @@ import "./Safety.css";
 import { FaArrowRightLong } from "react-icons/fa6";
 import { IoIosRadio } from "react-icons/io";
 import { FaUserCheck, FaLocationDot, FaShieldHalved } from "react-icons/fa6";
+import { MdSupportAgent } from "react-icons/md";
 
 function Safety() {
   return (
@@ -135,6 +136,26 @@ function Safety() {
                   disputes.
                 </li>
               </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="safety4">
+        <div className="container">
+          <div className="safety4-content flex flex-align flex-between">
+            <div className="safety4-block flex flex-align gap-20">
+              <MdSupportAgent className="safety4-icon" />
+              <div className="safety4-txt">
+                <h2>24/7 Safety & Support Desk</h2>
+                <p>SwiftRide Mobility Private Limited • 304-305, Prime Business Hub, Near Katargam Circle, Surat - 395004</p>
+              </div>
+            </div>
+
+            <div className="safety4-block1">
+              <div>Helpline: +91 261-450-8800</div>
+              <div>Email: support@swiftride.com</div>
+              <Link to="/about" className="flex flex-align sp gap-10"><span>Company info & office address</span><FaArrowRightLong /></Link>
             </div>
           </div>
         </div>

@@ -1,5 +1,6 @@
 .about {
   overflow: hidden;
+  padding: 50px 0;
 }
 
 .about-page {
@@ -41,6 +42,7 @@
 
 .about2 {
   background-color: #f5f7f8;
+  padding: 50px 0;
 }
 
 .about2-img {
@@ -64,27 +66,29 @@
 
 .img-about3 {
   width: 50%;
+  position: relative;
 }
 
 .about3-img {
   border-radius: 20px;
-  position: relative;
 }
 
 .img-txt {
   position: absolute;
   background-color: #efefee;
   border-radius: 50px;
-  bottom: -5px;
-  right: 920px;
+  top: 14px;
+  right: 14px;
   z-index: 99;
-  padding: 5px;
+  padding: 6px 14px;
   box-shadow: 0 2px 8px rgba(27, 39, 46, 0.06);
 }
 
-.img-txt:hover span {
+.img-txt .img-icon{
   color: #0866e9;
 }
+
+
 
 .img-txt span {
   align-items: center;
@@ -117,6 +121,7 @@
 
 .about4 {
   background-color: #f5f7f8;
+  padding: 50px 0;
 }
 
 .info-head {
@@ -225,21 +230,6 @@
 }
 
 @media (min-width: 600px) and (max-width: 992px) {
-  .about-page {
-    flex-direction: column;
-  }
-
-  .about-txt h2,
-  .about-txt h1,
-  .about-txt p {
-    text-align: center;
-  }
-
-  .about-link {
-    justify-content: center;
-    gap: 20px;
-  }
-
   .cards {
     flex-direction: column;
   }
@@ -265,4 +255,20 @@
   .info-card {
     width: 48%;
   }
+}
+
+@media (min-width: 600px) and (max-width: 1400px) {
+  .about-page {
+    flex-direction: column;
+  }
+  .about-txt h2,
+  .about-txt h1,
+  .about-txt p {
+    text-align: center;
+  }
+
+  .about-link {
+    justify-content: center;
+    gap: 20px;
+  } 
 }

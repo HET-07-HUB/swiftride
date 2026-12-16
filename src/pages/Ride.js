@@ -9,7 +9,7 @@ import { FaCalendarDay } from "react-icons/fa";
 function Ride() {
   return (
     <main>
-      <div>
+      <div className="rides-page">
         <div className="container">
           <div className="ride-page flex">
             <div className="rides">
