@@ -6,7 +6,7 @@ import Footer from './components/Footer';
 import Ride from './pages/Ride';
 import About from './pages/About';
 import Safety from './pages/Safety';
-
+import Service from './pages/Service';
 function App() {
   return (
     <>
@@ -16,6 +16,7 @@ function App() {
         <Route path="ride" element={<Ride />} />
         <Route path="safety" element={<Safety />} />
         <Route path="about" element={<About />}/>
+        <Route path="service" element={<Service />}/>
       </Routes>
       <Footer/>
     </>

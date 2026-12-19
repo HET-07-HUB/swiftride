@@ -35,7 +35,7 @@ function Footer() {
                       <Link to="/about">About Us</Link>
                     </li>
                     <li>
-                      <Link to="">Services</Link>
+                      <Link to="/service">Services</Link>
                     </li>
                     <li>
                       <Link to="/safety">Safety</Link>
