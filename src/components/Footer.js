@@ -57,10 +57,10 @@ function Footer() {
                       <Link to="drive">Drive</Link>
                     </li>
                     <li>
-                      <Link>Delivery</Link>
+                      <Link to="delivery">Delivery</Link>
                     </li>
                     <li>
-                      <Link>Airport</Link>
+                      <Link to="airport">Airport</Link>
                     </li>
                   </ul>
                 </div>
@@ -73,16 +73,16 @@ function Footer() {
                 <div className="block-list">
                   <ul>
                     <li>
-                      <Link>Terms of Service</Link>
+                      <Link to="terms">Terms of Service</Link>
                     </li>
                     <li>
-                      <Link>Privacy Policy</Link>
+                      <Link to="privacy">Privacy Policy</Link>
                     </li>
                     <li>
-                      <Link>Fare Policy</Link>
+                      <Link to="cancellation">Cancellation Policy</Link>
                     </li>
                     <li>
-                      <Link>Help Center</Link>
+                      <Link to="contact">Help Center</Link>
                     </li>
                   </ul>
                 </div>

@@ -128,7 +128,7 @@ function About() {
                 tracking and 24/7 in-app emergency assistance, we keep you safe
                 on every journey.
               </p>
-              <Link className="flex flex-align gap-10">
+              <Link className="flex flex-align gap-10" to="/safety">
                 <span>See Our Safety Standards</span>
                 <FaArrowRightLong />
               </Link>

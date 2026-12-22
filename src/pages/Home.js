@@ -26,14 +26,14 @@ function Home() {
                 them.
               </p>
               <div className="hero-link flex">
-                <Link to="/" className="link-1 flex">
+                <Link to="/ride" className="link-1 flex">
                   <div className="book flex">
                     <FaCar className="icon" />
                     <span>Book a Ride</span>
                   </div>
                   <FaArrowRightLong className="icon arrow" />
                 </Link>
-                <Link to="/" className="link-2 flex">
+                <Link to="/drive" className="link-2 flex">
                   <RiSteeringFill className="wheel" />
                   <span>Ride With Us</span>
                 </Link>
@@ -146,7 +146,7 @@ function Home() {
                 </div>
 
                 <div className="move-link flex">
-                  <Link to="/">Learn More</Link>
+                  <Link to="/about">Learn More</Link>
                   <FaArrowRightLong className="learn" />
                 </div>
               </div>

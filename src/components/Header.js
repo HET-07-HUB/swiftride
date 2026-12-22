@@ -58,10 +58,10 @@ function Header() {
               </div>
 
               <div className="auth-btns flex">
-                <Link to={"login"} className="login-btn">
+                <Link to="login" className="login-btn">
                   Login
                 </Link>
-                <Link to={"signup"} className="signup-btn">
+                <Link to="signup" className="signup-btn">
                   Sign Up
                 </Link>
               </div>

@@ -134,15 +134,16 @@
 
 .service2-grid {
     flex-wrap: wrap;
+    justify-content: space-between;
 }
 
 .service2-box {
     width: calc(33.33% - 20px);
-    border: 1px solid #E2E7EA;;
+    border: 1px solid #E2E7EA;
     border-radius: 20px;
     position: relative;
     overflow: hidden;
-    transform: translateY(1);
+    transform: translateY(1px);
     transition: 0.3s ease-in-out;
 }
 
@@ -251,6 +252,7 @@
 .service3-img {
     width: calc(50% - 20px);
     border-radius: 30px;
+    object-fit: cover;
 }
 
 .service3-block1 img {
@@ -341,8 +343,12 @@
     margin-bottom: 10px;
     margin-top: 18px;
 }
+
+.service4-grid{
+    justify-content: space-between;
+}
 .service4-box{
-    flex: 1 ;
+    /* flex: 1 ; */
     padding: 35px 25px;
     border: 1px solid #E5E7EB;
     width: calc(33.33% - 20px);
@@ -430,4 +436,226 @@
 
 .q-a:hover .a{
     display: block;
+}
+
+.service6-page{
+    background-color: #0866E9;
+    padding: 80px 0; 
+}
+
+.service6{
+    justify-content: space-between;
+}
+
+.service6-txt{
+    color: white;
+}
+
+.service6-eyebrow{
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.service6-txt h2{
+    margin: 10px 0;
+    font-size: 34px;
+}
+
+.service6 a{
+    font-weight: 700;
+    background-color: white;
+    color: #0866E9;
+    padding: 15px 25px;
+    border-radius: 30px;
+}
+
+@media only screen and (max-width: 600px){
+    .service1{
+        flex-direction: column;
+    }
+
+    .service1-eyebrow{
+        font-size: 16px;
+    }
+
+    .service1-txt h1{
+        text-align: left;
+        font-size: 42px;
+    }
+
+    .service1-link{
+        flex-direction: column;
+    }
+
+    .service1-link a{
+        width: 100%;
+        font-size: 14px;
+        justify-content: center;
+    }
+
+    .service1-block2 img{
+       height: 300px; 
+    }
+
+    .service1-float{
+        left: 10px;
+        bottom: 10px;
+    }
+
+    .service2-box {
+        width: 100%;
+    }
+
+    .service3{
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .service3-img{
+        width: 100%;
+    }
+
+    .service4-grid{
+        flex-direction: column;
+    }
+
+    .service4-box{
+        width: 100%;
+    }
+
+    .service5-q{
+        margin: auto;
+    }
+
+    .service6{
+        flex-direction: column;
+        gap: 40px;
+        align-items: flex-start;
+    }
+
+    .service6-txt h2{
+        font-size: 28px;
+    }
+}
+
+@media (min-width: 600px) and (max-width: 992px){
+    .service1{
+        flex-direction: column;
+    }
+
+    .service1-eyebrow{
+        font-size: 16px;
+    }
+
+    .service1-txt h1{
+        text-align: left;
+        font-size: 42px;
+    }
+
+
+    .service1-link a{
+        width: 100%;
+        font-size: 14px;
+        justify-content: center;
+    }
+
+    .service1-block2 img{
+       height: auto; 
+    }
+
+    .service1-float{
+        left: 10px;
+        bottom: 10px;
+    }
+
+    .service2-grid{
+        gap: 10px;
+    }
+
+    .service2-box {
+        width: calc(50% - 10px);
+    }
+
+    .service3{
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .service3-img{
+        width: 100%;
+    }
+
+    .service4-grid {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .service4-box {
+        width: calc(50% - 10px);
+    }
+
+    .service5-q{
+        margin: auto;
+    }
+
+    .service6-txt{
+        width: 60%;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1200px){
+
+
+    .service1-txt h1{
+        text-align: left;
+        font-size: 42px;
+    }
+
+
+    .service1-link a{
+        width: 100%;
+        font-size: 14px;
+        justify-content: center;
+    }
+
+    .service1-block2{
+       width: 45%; 
+    }
+
+    .service1-block2 img{
+        height: auto;
+    }
+
+    .service1-float{
+        bottom: 10px;
+        left: -30px;
+        padding: 15px 15px;
+    }
+
+    .service1-icon {
+        padding: 8px;
+        font-size: 30px;
+    }
+
+    .service1-float h4{
+        font-size: 16px;
+    }
+
+    .service1-float div{
+        font-size: 12px;
+    }
+
+    .box-txt p {
+        font-size: 12px;
+    }
+    .service5-q{
+        margin: auto;
+    }
+}
+
+@media (min-width: 1200px) and (max-width: 1400px){
+    .service5-q{
+        margin: 0 200px;
+    }
 }
